@@ -1,27 +1,28 @@
 {
   "enabled": true,
   "soccer": {
-    "season": 4,
-    "day": 33,
+    "season": 5,
+    "day": 0,
     "rolls": [
       "crown-alpha:s2:roll0",
       "crown-alpha:s3:roll5",
-      "crown-alpha:s4:roll0"
+      "crown-alpha:s4:roll0",
+      "crown-alpha:s5:roll0"
     ],
-    "postedHWM": 4000331
+    "postedHWM": 4000332
   },
   "golf": {
     "season": 3,
-    "day": 21,
+    "day": 22,
     "rolls": [
       "sga-mrdklysr-2qbfer:s2:roll0",
       "sga-mrdklysr-2qbfer:s3:roll0"
     ],
-    "postedHWM": 3000211
+    "postedHWM": 3000212
   },
   "lastRun": {
     "g1": "2026-11-28",
     "main": "2026-11-28",
-    "companions": "2026-11-28"
+    "companions": "2026-11-29"
   }
 }
