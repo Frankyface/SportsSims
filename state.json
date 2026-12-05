@@ -9,7 +9,7 @@
       "crown-alpha:s4:roll0",
       "crown-alpha:s5:roll0"
     ],
-    "postedHWM": 5000042
+    "postedHWM": 5000050
   },
   "golf": {
     "season": 3,
@@ -18,10 +18,10 @@
       "sga-mrdklysr-2qbfer:s2:roll0",
       "sga-mrdklysr-2qbfer:s3:roll0"
     ],
-    "postedHWM": 3000262
+    "postedHWM": 3000270
   },
   "lastRun": {
-    "g1": "2026-12-04",
+    "g1": "2026-12-05",
     "main": "2026-12-04",
     "companions": "2026-12-05"
   }
