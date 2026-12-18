@@ -1,0 +1,34 @@
+{
+  "posts": [
+    {
+      "account": "soccer",
+      "order": 1,
+      "kind": "photo",
+      "caption": "📊 THE TABLE — Round 6, Season 5\n\nThe Crowns lead on 12 pts, 3 clear of The Terriers.\nThe Artisans prop up the table.\nTop 4 make the playoffs.\n\nWho's winning the title? 👇\n#ESSPN #SimSoccer",
+      "image": "soccer-s5-d17-r6-table.png"
+    }
+  ],
+  "cursor": {
+    "soccer": {
+      "season": 5,
+      "day": 18,
+      "rolls": [
+        "crown-alpha:s2:roll0",
+        "crown-alpha:s3:roll5",
+        "crown-alpha:s4:roll0",
+        "crown-alpha:s5:roll0"
+      ],
+      "postedHWM": 5000172
+    },
+    "golf": {
+      "season": 3,
+      "day": 40,
+      "rolls": [
+        "sga-mrdklysr-2qbfer:s2:roll0",
+        "sga-mrdklysr-2qbfer:s3:roll0"
+      ],
+      "postedHWM": 3000392
+    }
+  },
+  "slot": "companions"
+}
