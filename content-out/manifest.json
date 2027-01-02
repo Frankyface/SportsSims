@@ -1,0 +1,35 @@
+{
+  "posts": [
+    {
+      "account": "golf",
+      "order": 1,
+      "kind": "reel",
+      "caption": "⛳ The Pinnacle Championship — Round 1, Group 1 · A MAJOR\nEvery shot, all nine holes.\nVic Steele leads on -3 after 9 holes.\nWho wins it? Drop your pick 👇\n#ESSPN #SimGolf #PINNACLE",
+      "video": "golf-s3-d53-r1-g1.mp4",
+      "board": "golf-s3-d53-r1-lb.png"
+    }
+  ],
+  "cursor": {
+    "soccer": {
+      "season": 5,
+      "day": 31,
+      "rolls": [
+        "crown-alpha:s2:roll0",
+        "crown-alpha:s3:roll5",
+        "crown-alpha:s4:roll0",
+        "crown-alpha:s5:roll0"
+      ],
+      "postedHWM": 5000310
+    },
+    "golf": {
+      "season": 3,
+      "day": 53,
+      "rolls": [
+        "sga-mrdklysr-2qbfer:s2:roll0",
+        "sga-mrdklysr-2qbfer:s3:roll0"
+      ],
+      "postedHWM": 3000530
+    }
+  },
+  "slot": "g1"
+}
